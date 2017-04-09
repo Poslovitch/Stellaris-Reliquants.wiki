@@ -8,4 +8,4 @@ Mais si les Reliquants ont disparus, leurs créations, elles, existent toujours.
 
 L'**Oeil Céleste**, la **Cité Lanthanide**, le **Flambeau** ou encore le mystérieux **Catalyseur** seront peut-être la clé de votre hégémonie... ou celle de votre anéantissement.
 
-> La torche est le support de la lumière. La lumière est le guide de la Vie. La Vie doit devenir le guide du Tout.
+> La torche est le support de la lumière. La lumière est un guide. La Vie doit devenir la torche du Tout.
