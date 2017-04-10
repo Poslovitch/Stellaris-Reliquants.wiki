@@ -11,7 +11,7 @@ La technologie reliquane n'est pas compatible avec la technologie "conventionnel
 
 ### Interfaçage Reliquant amélioré
 **Type\_.** ![Informatique](http://www.stellariswiki.com/images/thumb/1/1d/Computing.png/24px-Computing.png) Informatique  
-**Coût\_.** 2100  
+**Coût\_.** 3776  
 **Prérequis\_.** recherche **Interfaçage Reliquant basique**  
 **Description\_.** _Nous maîtrisons la technologie reliquane, toutefois il semble que notre interfaçage n'est pas des plus efficaces. Nous devrions l'améliorer, surtout si nous désirons prendre le contrôle de structures reliquanes offensives._
 
