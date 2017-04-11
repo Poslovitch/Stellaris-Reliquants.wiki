@@ -21,5 +21,5 @@ La technologie reliquane n'est pas compatible avec la technologie "conventionnel
 **Type\_** ![Nouveaux mondes](http://www.stellariswiki.com/images/thumb/b/bf/New_Worlds.png/24px-New_Worlds.png) Nouveaux mondes  
 **Coût\_** 2600  
 **Prérequis\_** recherches **Interfaçage Reliquant basique**, **Manipulation atmosphérique** ; évènement **Manipulation atmosphérique Reliquane**  
-**Description\_** _La méthode de terraformation des Reliquants est particulièrement efficace. Ils construisent en orbite de la planète des "Sauveurs", des stations qui vont bombarder la planète de radiations spécifiques. Nous ne savons pas encore en détail comment cela fonctionne, toutefois nous pouvons adapter cette technologie._
+**Description\_** _La méthode de terraformation des Reliquants est particulièrement efficace. Ils construisent en orbite de la planète des "Sauveurs", des stations qui vont bombarder la planète de radiations spécifiques. Nous ne savons pas encore en détail comment cela fonctionne, toutefois nous pouvons adapter cette technologie._  
 **Effets\_** Vitesse de terraformation x1.2
