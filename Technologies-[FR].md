@@ -28,5 +28,5 @@ La technologie reliquane n'est pas compatible avec la technologie "conventionnel
 **Type\_** ![Informatique](http://www.stellariswiki.com/images/thumb/1/1d/Computing.png/24px-Computing.png) Informatique  
 **Coût\_** 3000  
 **Prérequis\_** recherche [Interfaçage Reliquant avancé] ; évènement [Drones de combats Reliquants]  
-**Description\_** _Les drones Reliquants se montrent très puissants et rapides quand ils sont en groupe. Nous avons récupéré le noyau de quelques uns. Nous pouvons donc développer à partir de ceux-ci des processeurs de combat plus efficaces._
+**Description\_** _Les drones Reliquants se montrent très puissants et rapides quand ils sont en groupe. Nous avons récupéré le noyau de quelques uns. Nous pouvons donc développer à partir de ceux-ci des processeurs de combat plus efficaces._  
 **Débloque\_** Composant [Processeur de combat Reliquant]
